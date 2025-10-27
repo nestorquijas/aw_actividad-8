@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 4</title>
+    <script>
+        function cambiarFondo(){
+            const secciones=document.querySelectorAll("section");
+            secciones.forEach(sec=>{
+                sec.style.backgroundColor="lightgreen";
+                sec.style.padding="10px";
+                sec.style.margin="5px";
+                sec.style.borderRadius="5px";
+            })
+        }
+    </script>
+</head>
+<body>
+    <section>Hola buenas tardes mi nombre es russell y soy un guía explorador de la tribu 54 guarida 12</section>
+    <section>Hola buenas tardes mi nombre es russell y soy un guía explorador de la tribu 54 guarida 12</section>
+    <section>Hola buenas tardes mi nombre es russell y soy un guía explorador de la tribu 54 guarida 12</section>
+    <button onclick="cambiarFondo()">Cambiar fondo</button>
+    <p><a href="index.html">Volver al inicio</a></p>
+</body>
+</html>

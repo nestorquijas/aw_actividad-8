@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 2</title>
+    <script>
+        function cambiarColor(){
+            const notas=document.getElementsByClassName("nota");
+            for (let i=0; i<notas.length; i++){
+                notas[i].style.color="green";
+            }
+        }
+    </script>
+</head>
+<body>
+    <p class="nota">Mi nombre es Nestor Emmanuel Quijas Cruz</p>
+    <p class="nota">Mi mamá se llama Maria Cruz</p>
+    <p class="nota">Mi abuelita se llama Maria Lazo</p>
+    <button onclick="cambiarColor()">Cambiar color</button>
+    <p><a href="index.html">Volver al inicio</a></p>
+</body>
+</html>
